@@ -1,0 +1,51 @@
+PASS tests/unit/aggregator.test.ts (8.292 s)
+PASS tests/integration/auth.test.ts (12.786 s)
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      2026-02-22 04:00:40 [[33mwarn[39m]: Failed login attempt (wrong password) for user: admin
+
+      at Console.log (node_modules/winston/lib/winston/transports/console.js:87:23)
+
+    console.log
+      2026-02-22 04:00:40 [[32minfo[39m]: User admin logged in successfully [Role: admin]
+
+      at Console.log (node_modules/winston/lib/winston/transports/console.js:87:23)
+
+PASS tests/integration/hashes.test.ts (16.447 s)
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.warn
+      Docker daemon not available for TestContainers. Falling back to mocked DB for tests.
+
+      24 |             process.env.DATABASE_URL = pgContainer.getConnectionUri();
+      25 |         } catch (err: any) {
+    > 26 |             console.warn('Docker daemon not available for TestContainers. Falling back to mocked DB for tests.');
+         |                     ^
+      27 |             // Fallback mock implementations
+      28 |             jest.mock('../../src/config/db', () => ({
+      29 |                 pool: {
+
+      at Object.<anonymous> (tests/integration/hashes.test.ts:26:21)
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+
+Test Suites: 3 passed, 3 total
+Tests:       14 passed, 14 total
+Snapshots:   0 total
+Time:        17.991 s
+Ran all test suites.

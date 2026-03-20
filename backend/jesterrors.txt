@@ -1,0 +1,114 @@
+FAIL tests/integration/auth.test.ts (7.285 s)
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+    console.log
+      2026-02-22 03:56:39 [[33mwarn[39m]: Failed login attempt (wrong password) for user: admin
+
+      at Console.log (node_modules/winston/lib/winston/transports/console.js:87:23)
+
+    console.log
+      2026-02-22 03:56:39 [[33mwarn[39m]: Failed login attempt (wrong password) for user: admin
+
+      at Console.log (node_modules/winston/lib/winston/transports/console.js:87:23)
+
+  ● Auth API Integration Tests › should allow login with valid parameters and return JWT payload
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 401
+
+    [0m [90m 33 |[39m             [33m.[39msend({ username[33m:[39m [32m'admin'[39m[33m,[39m password[33m:[39m [32m'DemoPass123!'[39m })[33m;[39m
+     [90m 34 |[39m
+    [31m[1m>[22m[39m[90m 35 |[39m         expect(res[33m.[39mstatus)[33m.[39mtoBe([35m200[39m)[33m;[39m
+     [90m    |[39m                            [31m[1m^[22m[39m
+     [90m 36 |[39m         expect(res[33m.[39mbody[33m.[39maccessToken)[33m.[39mtoBeDefined()[33m;[39m
+     [90m 37 |[39m         expect(res[33m.[39mbody[33m.[39mrefreshToken)[33m.[39mtoBeDefined()[33m;[39m
+     [90m 38 |[39m         expect(res[33m.[39mbody[33m.[39mrole)[33m.[39mtoBe([32m'admin'[39m)[33m;[39m[0m
+
+      at Object.<anonymous> (tests/integration/auth.test.ts:35:28)
+
+FAIL tests/integration/hashes.test.ts (7.57 s)
+  ● Console
+
+    console.log
+      [dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+
+      at _log (node_modules/dotenv/lib/main.js:139:11)
+
+  ● Hash API Workflow & DB Integration Tests › should deny invalid hash formats entirely
+
+    Could not find a working container runtime strategy
+
+    [0m [90m 18 |[39m     beforeAll([36masync[39m () [33m=>[39m {
+     [90m 19 |[39m         [90m// Spin up dynamic Postgres Instance[39m
+    [31m[1m>[22m[39m[90m 20 |[39m         pgContainer [33m=[39m [36mawait[39m [36mnew[39m [33mPostgreSqlContainer[39m([32m"postgres:15-alpine"[39m)[33m.[39mstart()[33m;[39m
+     [90m    |[39m                       [31m[1m^[22m[39m
+     [90m 21 |[39m
+     [90m 22 |[39m         [90m// Override the pool connection logic directly by manipulating env before init DB[39m
+     [90m 23 |[39m         process[33m.[39menv[33m.[39m[33mDATABASE_URL[39m [33m=[39m pgContainer[33m.[39mgetConnectionUri()[33m;[39m[0m
+
+      at getContainerRuntimeClient (node_modules/testcontainers/src/container-runtime/clients/client.ts:63:9)
+      at PostgreSqlContainer.start (node_modules/testcontainers/src/generic-container/generic-container.ts:90:20)
+      at PostgreSqlContainer.start (node_modules/@testcontainers/postgresql/src/postgresql-container.ts:130:43)
+      at Object.<anonymous> (tests/integration/hashes.test.ts:20:23)
+
+  ● Hash API Workflow & DB Integration Tests › should execute full lookup workflow natively and return merged object schema
+
+    Could not find a working container runtime strategy
+
+    [0m [90m 18 |[39m     beforeAll([36masync[39m () [33m=>[39m {
+     [90m 19 |[39m         [90m// Spin up dynamic Postgres Instance[39m
+    [31m[1m>[22m[39m[90m 20 |[39m         pgContainer [33m=[39m [36mawait[39m [36mnew[39m [33mPostgreSqlContainer[39m([32m"postgres:15-alpine"[39m)[33m.[39mstart()[33m;[39m
+     [90m    |[39m                       [31m[1m^[22m[39m
+     [90m 21 |[39m
+     [90m 22 |[39m         [90m// Override the pool connection logic directly by manipulating env before init DB[39m
+     [90m 23 |[39m         process[33m.[39menv[33m.[39m[33mDATABASE_URL[39m [33m=[39m pgContainer[33m.[39mgetConnectionUri()[33m;[39m[0m
+
+      at getContainerRuntimeClient (node_modules/testcontainers/src/container-runtime/clients/client.ts:63:9)
+      at PostgreSqlContainer.start (node_modules/testcontainers/src/generic-container/generic-container.ts:90:20)
+      at PostgreSqlContainer.start (node_modules/@testcontainers/postgresql/src/postgresql-container.ts:130:43)
+      at Object.<anonymous> (tests/integration/hashes.test.ts:20:23)
+
+  ● Hash API Workflow & DB Integration Tests › should return recent lookups correctly
+
+    Could not find a working container runtime strategy
+
+    [0m [90m 18 |[39m     beforeAll([36masync[39m () [33m=>[39m {
+     [90m 19 |[39m         [90m// Spin up dynamic Postgres Instance[39m
+    [31m[1m>[22m[39m[90m 20 |[39m         pgContainer [33m=[39m [36mawait[39m [36mnew[39m [33mPostgreSqlContainer[39m([32m"postgres:15-alpine"[39m)[33m.[39mstart()[33m;[39m
+     [90m    |[39m                       [31m[1m^[22m[39m
+     [90m 21 |[39m
+     [90m 22 |[39m         [90m// Override the pool connection logic directly by manipulating env before init DB[39m
+     [90m 23 |[39m         process[33m.[39menv[33m.[39m[33mDATABASE_URL[39m [33m=[39m pgContainer[33m.[39mgetConnectionUri()[33m;[39m[0m
+
+      at getContainerRuntimeClient (node_modules/testcontainers/src/container-runtime/clients/client.ts:63:9)
+      at PostgreSqlContainer.start (node_modules/testcontainers/src/generic-container/generic-container.ts:90:20)
+      at PostgreSqlContainer.start (node_modules/@testcontainers/postgresql/src/postgresql-container.ts:130:43)
+      at Object.<anonymous> (tests/integration/hashes.test.ts:20:23)
+
+
+  ● Test suite failed to run
+
+    TypeError: Cannot read properties of undefined (reading 'end')
+
+    [0m [90m 37 |[39m
+     [90m 38 |[39m     afterAll([36masync[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 39 |[39m         [36mawait[39m pool[33m.[39mend()[33m;[39m
+     [90m    |[39m                    [31m[1m^[22m[39m
+     [90m 40 |[39m         [36mif[39m (pgContainer) {
+     [90m 41 |[39m             [36mawait[39m pgContainer[33m.[39mstop()[33m;[39m
+     [90m 42 |[39m         }[0m
+
+      at Object.<anonymous> (tests/integration/hashes.test.ts:39:20)
+
+Test Suites: 2 failed, 2 total
+Tests:       4 failed, 2 passed, 6 total
+Snapshots:   0 total
+Time:        8.903 s, estimated 10 s
+Ran all test suites matching tests/integration/auth.test.ts|tests/integration/hashes.test.ts.

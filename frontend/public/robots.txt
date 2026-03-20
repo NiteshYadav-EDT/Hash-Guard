@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Block sensitive areas
+Disallow: /api/
+Disallow: /admin/
+Disallow: /.env
+Disallow: /src/
+Disallow: /node_modules/
+
+# Allow specific API endpoints for documentation
+Allow: /api/health
+Allow: /api/docs
+
+# Sitemap location
+Sitemap: https://hashguard.cyberedt.com/sitemap.xml
+
+# Crawl delay (optional, be nice to servers)
+Crawl-delay: 1

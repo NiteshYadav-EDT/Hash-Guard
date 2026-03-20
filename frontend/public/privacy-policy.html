@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - HashGuard Sentinel | CyberEDT</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: #000000;
+            background-color: #f8fafc;
+        }
+        .main-container {
+            display: flex;
+            max-width: 1400px;
+            margin: 0 auto;
+            min-height: 100vh;
+        }
+        .sidebar {
+            width: 280px;
+            background: #ffffff;
+            border-right: 1px solid #e5e7eb;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow-y: auto;
+            padding: 30px 20px;
+        }
+        .logo-container {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .logo {
+            max-width: 180px;
+            height: auto;
+            margin-bottom: 15px;
+        }
+        .company-name {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #000000;
+            margin: 0;
+        }
+        .document-title {
+            font-size: 0.9rem;
+            color: #6b7280;
+            margin: 5px 0 0 0;
+        }
+        .toc {
+            margin-top: 30px;
+        }
+        .toc h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #000000;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .toc ul {
+            list-style: none;
+            padding: 0;
+        }
+        .toc li {
+            margin: 8px 0;
+        }
+        .toc a {
+            color: #4b5563;
+            text-decoration: none;
+            font-size: 0.9rem;
+            padding: 8px 12px;
+            display: block;
+            border-radius: 6px;
+            transition: all 0.2s;
+        }
+        .toc a:hover {
+            background: #f3f4f6;
+            color: #2563eb;
+        }
+        .toc a.active {
+            background: #2563eb;
+            color: white;
+        }
+        .content {
+            flex: 1;
+            background: #ffffff;
+            padding: 50px 60px;
+            overflow-y: auto;
+        }
+        .content-header {
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #e5e7eb;
+        }
+        .content h1 {
+            color: #000000;
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        .content-subtitle {
+            color: #6b7280;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+        .last-updated {
+            color: #9ca3af;
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+        .content h2 {
+            color: #000000;
+            margin-top: 50px;
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+            font-weight: 600;
+            border-left: 4px solid #2563eb;
+            padding-left: 20px;
+        }
+        .content h3 {
+            color: #000000;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            font-size: 1.4rem;
+            font-weight: 600;
+        }
+        .content p {
+            margin: 20px 0;
+            color: #000000;
+            font-size: 1rem;
+        }
+        .content ul, .content ol {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+        .content li {
+            margin: 12px 0;
+            color: #000000;
+            font-size: 1rem;
+        }
+        .contact-info {
+            background: #f8fafc;
+            padding: 30px;
+            border-left: 4px solid #2563eb;
+            margin: 40px 0;
+            border-radius: 8px;
+        }
+        .highlight {
+            background: #fef3c7;
+            padding: 25px;
+            border-left: 4px solid #f59e0b;
+            margin: 30px 0;
+            border-radius: 8px;
+            font-weight: 500;
+        }
+        .content-footer {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid #e5e7eb;
+            text-align: center;
+        }
+        .back-to-top {
+            background: #2563eb;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: background 0.2s;
+            margin-top: 20px;
+        }
+        .back-to-top:hover {
+            background: #1d4ed8;
+        }
+        @media (max-width: 1024px) {
+            .sidebar {
+                width: 220px;
+                padding: 20px 15px;
+            }
+            .content {
+                padding: 40px 30px;
+            }
+        }
+        .back-to-dashboard {
+            background: #10b981;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: background 0.2s;
+            margin-right: 15px;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .back-to-dashboard:hover {
+            background: #059669;
+        }
+        .footer-buttons {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        @media (max-width: 768px) {
+            .main-container {
+                flex-direction: column;
+            }
+            .sidebar {
+                width: 100%;
+                height: auto;
+                position: relative;
+                border-right: none;
+                border-bottom: 1px solid #e5e7eb;
+                padding: 20px;
+            }
+            .content {
+                padding: 30px 20px;
+            }
+            .content h1 {
+                font-size: 2.2rem;
+            }
+            .content h2 {
+                font-size: 1.5rem;
+            }
+            .toc {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <aside class="sidebar">
+            <div class="logo-container">
+                <img src="/EDTlogo.jpg" alt="CyberEDT Logo" class="logo">
+                <h2 class="company-name">CyberEDT</h2>
+                <p class="document-title">HashGuard Sentinel</p>
+            </div>
+            
+            <nav class="toc">
+                <h3>Table of Contents</h3>
+                <ul>
+                    <li><a href="#introduction" class="nav-link">Introduction</a></li>
+                    <li><a href="#information-we-collect" class="nav-link">Information We Collect</a></li>
+                    <li><a href="#how-we-use-information" class="nav-link">How We Use Information</a></li>
+                    <li><a href="#hash-data-processing-policy" class="nav-link">Hash Data Processing Policy</a></li>
+                    <li><a href="#third-party-services" class="nav-link">Third-Party Services</a></li>
+                    <li><a href="#cookies-analytics" class="nav-link">Cookies & Analytics</a></li>
+                    <li><a href="#data-security" class="nav-link">Data Security</a></li>
+                    <li><a href="#data-retention" class="nav-link">Data Retention</a></li>
+                    <li><a href="#user-rights" class="nav-link">User Rights</a></li>
+                    <li><a href="#childrens-privacy" class="nav-link">Children's Privacy</a></li>
+                    <li><a href="#policy-updates" class="nav-link">Policy Updates</a></li>
+                    <li><a href="#contact-information" class="nav-link">Contact Information</a></li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <main class="content">
+            <header class="content-header">
+                <h1>Privacy Policy</h1>
+                <p class="content-subtitle">Your privacy is important to us. This policy explains how we collect, use, and protect your information.</p>
+                <p class="last-updated">Last updated: March 13, 2026</p>
+            </header>
+            
+            <section id="introduction">
+                <h2>Introduction</h2>
+                <p>CyberEDT ("we," "our," or "us") operates HashGuard Sentinel, a cybersecurity tool designed for malware hash intelligence analysis. This Privacy Policy explains how we collect, use, and protect information when you use our HashGuard Sentinel service.</p>
+                <p>By using HashGuard Sentinel, you agree to the collection and use of information in accordance with this policy.</p>
+            </section>
+
+            <section id="information-we-collect">
+                <h2>Information We Collect</h2>
+                
+                <h3>Hash Data</h3>
+                <p>We collect hash values (MD5, SHA1, SHA256) that you voluntarily submit for analysis. This includes:</p>
+                <ul>
+                    <li>File hash values you enter into our system</li>
+                    <li>Timestamps of hash submissions</li>
+                    <li>Analysis results and threat intelligence data</li>
+                </ul>
+
+                <h3>Technical Information</h3>
+                <p>We automatically collect certain technical information:</p>
+                <ul>
+                    <li>IP address and general geographic location</li>
+                    <li>Browser type and version</li>
+                    <li>Device information and operating system</li>
+                    <li>Pages visited and time spent on our service</li>
+                    <li>API request patterns and frequency</li>
+                </ul>
+
+                <h3>Account Information</h3>
+                <p>If you create an account, we collect:</p>
+                <ul>
+                    <li>Username and email address</li>
+                    <li>Authentication tokens</li>
+                    <li>Usage history and preferences</li>
+                </ul>
+            </section>
+
+            <section id="how-we-use-information">
+                <h2>How We Use Information</h2>
+                <p>We use collected information for the following purposes:</p>
+                <ul>
+                    <li><strong>Service Provision:</strong> To provide hash analysis and threat intelligence services</li>
+                    <li><strong>Security:</strong> To monitor for abuse, attacks, and unauthorized access</li>
+                    <li><strong>Analytics:</strong> To understand usage patterns and improve our services</li>
+                    <li><strong>Support:</strong> To respond to technical issues and user inquiries</li>
+                    <li><strong>Compliance:</strong> To meet legal and regulatory requirements</li>
+                </ul>
+            </section>
+
+            <section id="hash-data-processing-policy">
+                <h2>Hash Data Processing Policy</h2>
+                <div class="highlight">
+                    <p><strong>Important:</strong> HashGuard Sentinel does NOT upload or store your personal files. We only process the hash values you submit.</p>
+                </div>
+                
+                <h3>Hash Analysis Process</h3>
+                <ul>
+                    <li>Hash values are temporarily processed for threat intelligence analysis</li>
+                    <li>We may query external threat intelligence APIs (such as VirusTotal) with submitted hashes</li>
+                    <li>Hash queries may be logged for security analytics and service improvement</li>
+                    <li>No file content or personal data is transmitted or stored</li>
+                </ul>
+
+                <h3>Data Minimization</h3>
+                <p>We implement data minimization principles:</p>
+                <ul>
+                    <li>Only hash values necessary for analysis are collected</li>
+                    <li>No personal files are automatically uploaded</li>
+                    <li>Hash data is retained only as necessary for service provision</li>
+                </ul>
+            </section>
+
+            <section id="third-party-services">
+                <h2>Third-Party Services</h2>
+                
+                <h3>Threat Intelligence APIs</h3>
+                <p>We may integrate with third-party threat intelligence services:</p>
+                <ul>
+                    <li>VirusTotal API for malware detection</li>
+                    <li>Other cybersecurity threat feeds</li>
+                    <li>Hash values may be shared with these services for analysis</li>
+                    <li>These services have their own privacy policies governing data use</li>
+                </ul>
+
+                <h3>Service Providers</h3>
+                <p>We may use third-party service providers for:</p>
+                <ul>
+                    <li>Cloud hosting and infrastructure</li>
+                    <li>Analytics and monitoring services</li>
+                    <li>Security and fraud prevention</li>
+                </ul>
+            </section>
+
+            <section id="cookies-analytics">
+                <h2>Cookies & Analytics</h2>
+                <p>We may use cookies and similar technologies:</p>
+                <ul>
+                    <li><strong>Essential Cookies:</strong> Required for basic site functionality</li>
+                    <li><strong>Analytics Cookies:</strong> To understand how our service is used</li>
+                    <li><strong>Security Cookies:</strong> To maintain security and prevent abuse</li>
+                </ul>
+                <p>You can control cookies through your browser settings.</p>
+            </section>
+
+            <section id="data-security">
+                <h2>Data Security</h2>
+                <p>We implement appropriate security measures to protect your information:</p>
+                <ul>
+                    <li>Encryption of data in transit and at rest</li>
+                    <li>Access controls and authentication mechanisms</li>
+                    <li>Regular security assessments and updates</li>
+                    <li>Employee training on data protection</li>
+                </ul>
+                <p>However, no method of transmission over the internet is 100% secure.</p>
+            </section>
+
+            <section id="data-retention">
+                <h2>Data Retention</h2>
+                <p>We retain information only as long as necessary:</p>
+                <ul>
+                    <li><strong>Hash Queries:</strong> Typically retained for 30 days for security analytics</li>
+                    <li><strong>Account Data:</strong> Retained while your account remains active</li>
+                    <li><strong>Analytics Data:</strong> Retained in aggregated, anonymized form</li>
+                    <li><strong>Legal Requirements:</strong> Data may be retained longer if required by law</li>
+                </ul>
+            </section>
+
+            <section id="user-rights">
+                <h2>User Rights</h2>
+                <p>Depending on your location, you may have the following rights:</p>
+                <ul>
+                    <li><strong>Access:</strong> Request copies of your personal information</li>
+                    <li><strong>Correction:</strong> Request correction of inaccurate information</li>
+                    <li><strong>Deletion:</strong> Request deletion of your personal information</li>
+                    <li><strong>Portability:</strong> Request transfer of your data</li>
+                    <li><strong>Objection:</strong> Object to processing of your information</li>
+                </ul>
+                <p>To exercise these rights, contact us at help@cyberedt.com.</p>
+            </section>
+
+            <section id="childrens-privacy">
+                <h2>Children's Privacy</h2>
+                <p>HashGuard Sentinel is not intended for children under 13. We do not knowingly collect personal information from children under 13. If we become aware of such collection, we will take steps to delete it immediately.</p>
+            </section>
+
+            <section id="policy-updates">
+                <h2>Policy Updates</h2>
+                <p>We may update this Privacy Policy from time to time. We will notify users of significant changes by:</p>
+                <ul>
+                    <li>Posting the updated policy on our website</li>
+                    <li>Sending email notifications to registered users</li>
+                    <li>Displaying prominent notices on our service</li>
+                </ul>
+                <p>Continued use of our service after changes constitutes acceptance of the updated policy.</p>
+            </section>
+
+            <section id="international-data-transfers">
+                <h2>International Data Transfers</h2>
+                <p>Your information may be processed and stored in countries other than your own. When we transfer data internationally, we ensure appropriate safeguards are in place to protect your information.</p>
+            </section>
+
+            <section id="contact-information">
+                <h2>Contact Information</h2>
+                <div class="contact-info">
+                    <p><strong>Company:</strong> CyberEDT</p>
+                    <p><strong>Platform:</strong> CyberEDT Cybersecurity Tools</p>
+                    <p><strong>Tool:</strong> HashGuard Sentinel</p>
+                    <p><strong>Email:</strong> help@cyberedt.com</p>
+                    <p><strong>Website:</strong> https://cyberedt.com</p>
+                    <p><strong>Location:</strong> Vadodara, Gujarat, India</p>
+                </div>
+            </section>
+
+            <footer class="content-footer">
+                <div class="footer-buttons">
+                    <a href="/" class="back-to-dashboard">← Back to Dashboard</a>
+                    <button class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ Back to Top</button>
+                </div>
+                <p class="last-updated">Last updated: March 13, 2026</p>
+            </footer>
+        </main>
+    </div>
+
+    <script>
+        // Active navigation highlighting
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('section[id]');
+            
+            function updateActiveNav() {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (window.pageYOffset >= sectionTop - 100) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === '#' + current) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+            
+            window.addEventListener('scroll', updateActiveNav);
+            updateActiveNav();
+            
+            // Smooth scrolling for navigation links
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const targetSection = document.getElementById(targetId);
+                    if (targetSection) {
+                        targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

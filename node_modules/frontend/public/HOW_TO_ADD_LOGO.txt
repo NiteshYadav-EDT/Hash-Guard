@@ -1,0 +1,9 @@
+To add your custom CyberEDT logo to this application:
+
+1. Copy your logo image file.
+2. Ensure its name is exactly "cyberedt-logo.png" (must be a PNG format file, but other formats like SVG will work if you change the extension here to match).
+3. Paste the file directly into this folder: 
+   c:\Users\ny336\Desktop\Projects\Cyber Security\Malware Hash Lookup\frontend\public\
+4. The page will automatically update! If it doesn't, refresh your browser.
+
+If you don't add the logo, the tool will gracefully fallback to the black "CyberEDT" text label.

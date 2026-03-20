@@ -1,0 +1,18 @@
+PASS tests/unit/aggregator.test.ts (9.202 s)
+  AggregatorService Unit Tests
+    isValidHash validation
+      √ should return true for valid MD5 (32 hex) (14 ms)
+      √ should return true for valid SHA1 (40 hex) (2 ms)
+      √ should return true for valid SHA256 (64 hex) (2 ms)
+      √ should return false for invalid hash lengths (2 ms)
+      √ should return false for invalid characters (2 ms)
+    Risk scoring algorithm
+      √ should correctly classify Clean (0-30) (81 ms)
+      √ should correctly classify Malicious (61-100) (68 ms)
+      √ should override with internal DB if blacklisted (hash starts with f) (62 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       8 passed, 8 total
+Snapshots:   0 total
+Time:        9.846 s
+Ran all test suites matching tests/unit/aggregator.test.ts.

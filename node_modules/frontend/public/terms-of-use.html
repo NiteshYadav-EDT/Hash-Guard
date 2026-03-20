@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Use - HashGuard Sentinel | CyberEDT</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: #000000;
+            background-color: #f8fafc;
+        }
+        .main-container {
+            display: flex;
+            max-width: 1400px;
+            margin: 0 auto;
+            min-height: 100vh;
+        }
+        .sidebar {
+            width: 280px;
+            background: #ffffff;
+            border-right: 1px solid #e5e7eb;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow-y: auto;
+            padding: 30px 20px;
+        }
+        .logo-container {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .logo {
+            max-width: 180px;
+            height: auto;
+            margin-bottom: 15px;
+        }
+        .company-name {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #000000;
+            margin: 0;
+        }
+        .document-title {
+            font-size: 0.9rem;
+            color: #6b7280;
+            margin: 5px 0 0 0;
+        }
+        .toc {
+            margin-top: 30px;
+        }
+        .toc h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #000000;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .toc ul {
+            list-style: none;
+            padding: 0;
+        }
+        .toc li {
+            margin: 8px 0;
+        }
+        .toc a {
+            color: #4b5563;
+            text-decoration: none;
+            font-size: 0.9rem;
+            padding: 8px 12px;
+            display: block;
+            border-radius: 6px;
+            transition: all 0.2s;
+        }
+        .toc a:hover {
+            background: #f3f4f6;
+            color: #2563eb;
+        }
+        .toc a.active {
+            background: #2563eb;
+            color: white;
+        }
+        .content {
+            flex: 1;
+            background: #ffffff;
+            padding: 50px 60px;
+            overflow-y: auto;
+        }
+        .content-header {
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #e5e7eb;
+        }
+        .content h1 {
+            color: #000000;
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        .content-subtitle {
+            color: #6b7280;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+        .last-updated {
+            color: #9ca3af;
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+        .content h2 {
+            color: #000000;
+            margin-top: 50px;
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+            font-weight: 600;
+            border-left: 4px solid #2563eb;
+            padding-left: 20px;
+        }
+        .content h3 {
+            color: #000000;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            font-size: 1.4rem;
+            font-weight: 600;
+        }
+        .content p {
+            margin: 20px 0;
+            color: #000000;
+            font-size: 1rem;
+        }
+        .content ul, .content ol {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+        .content li {
+            margin: 12px 0;
+            color: #000000;
+            font-size: 1rem;
+        }
+        .contact-info {
+            background: #f8fafc;
+            padding: 30px;
+            border-left: 4px solid #2563eb;
+            margin: 40px 0;
+            border-radius: 8px;
+        }
+        .highlight {
+            background: #fef3c7;
+            padding: 25px;
+            border-left: 4px solid #f59e0b;
+            margin: 30px 0;
+            border-radius: 8px;
+            font-weight: 500;
+        }
+        .warning {
+            background: #fee2e2;
+            padding: 25px;
+            border-left: 4px solid #ef4444;
+            margin: 30px 0;
+            border-radius: 8px;
+            font-weight: 500;
+        }
+        .content-footer {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid #e5e7eb;
+            text-align: center;
+        }
+        .back-to-top {
+            background: #2563eb;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: background 0.2s;
+            margin-top: 20px;
+        }
+        .back-to-top:hover {
+            background: #1d4ed8;
+        }
+        @media (max-width: 1024px) {
+            .sidebar {
+                width: 220px;
+                padding: 20px 15px;
+            }
+            .content {
+                padding: 40px 30px;
+            }
+        }
+        .back-to-dashboard {
+            background: #10b981;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: background 0.2s;
+            margin-right: 15px;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .back-to-dashboard:hover {
+            background: #059669;
+        }
+        .footer-buttons {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        @media (max-width: 768px) {
+            .main-container {
+                flex-direction: column;
+            }
+            .sidebar {
+                width: 100%;
+                height: auto;
+                position: relative;
+                border-right: none;
+                border-bottom: 1px solid #e5e7eb;
+                padding: 20px;
+            }
+            .content {
+                padding: 30px 20px;
+            }
+            .content h1 {
+                font-size: 2.2rem;
+            }
+            .content h2 {
+                font-size: 1.5rem;
+            }
+            .toc {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <aside class="sidebar">
+            <div class="logo-container">
+                <img src="/EDTlogo.jpg" alt="CyberEDT Logo" class="logo">
+                <h2 class="company-name">CyberEDT</h2>
+                <p class="document-title">HashGuard Sentinel</p>
+            </div>
+            
+            <nav class="toc">
+                <h3>Table of Contents</h3>
+                <ul>
+                    <li><a href="#acceptance-of-terms" class="nav-link">Acceptance of Terms</a></li>
+                    <li><a href="#description-of-service" class="nav-link">Description of Service</a></li>
+                    <li><a href="#permitted-use" class="nav-link">Permitted Use</a></li>
+                    <li><a href="#prohibited-activities" class="nav-link">Prohibited Activities</a></li>
+                    <li><a href="#intellectual-property" class="nav-link">Intellectual Property</a></li>
+                    <li><a href="#api-usage-rules" class="nav-link">API Usage Rules</a></li>
+                    <li><a href="#accuracy-disclaimer" class="nav-link">Accuracy Disclaimer</a></li>
+                    <li><a href="#limitation-of-liability" class="nav-link">Limitation of Liability</a></li>
+                    <li><a href="#termination" class="nav-link">Termination</a></li>
+                    <li><a href="#governing-law" class="nav-link">Governing Law</a></li>
+                    <li><a href="#changes-to-terms" class="nav-link">Changes to Terms</a></li>
+                    <li><a href="#contact-information" class="nav-link">Contact Information</a></li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <main class="content">
+            <header class="content-header">
+                <h1>Terms of Use</h1>
+                <p class="content-subtitle">Please read these terms carefully before using HashGuard Sentinel.</p>
+                <p class="last-updated">Last updated: March 13, 2026</p>
+            </header>
+            
+            <section id="acceptance-of-terms">
+                <h2>Acceptance of Terms</h2>
+                <p>By accessing and using HashGuard Sentinel ("the Service"), operated by CyberEDT, you agree to be bound by these Terms of Use ("Terms"). If you do not agree to these Terms, you may not access or use our Service.</p>
+                <p>These Terms constitute a legally binding agreement between you and CyberEDT regarding your use of HashGuard Sentinel.</p>
+            </section>
+
+        <section id="description-of-service">
+                <h2>Description of Service</h2>
+                <p>HashGuard Sentinel is a cybersecurity tool that provides:</p>
+                <ul>
+                    <li>Real-time malware hash intelligence analysis</li>
+                    <li>Threat detection and risk assessment</li>
+                    <li>Integration with external threat intelligence sources</li>
+                    <li>Security analytics and reporting</li>
+                </ul>
+                
+                <div class="highlight">
+                    <p><strong>Important:</strong> HashGuard Sentinel is designed for cybersecurity research, defensive security analysis, and threat intelligence purposes only.</p>
+                </div>
+            </section>
+
+            <section id="permitted-use">
+                <h2>Permitted Use</h2>
+                <p>You may use HashGuard Sentinel for:</p>
+                <ul>
+                    <li><strong>Defensive Security:</strong> Analyzing suspicious files for malware detection</li>
+                    <li><strong>Threat Research:</strong> Cybersecurity research and intelligence gathering</li>
+                    <li><strong>Incident Response:</strong> Investigating potential security incidents</li>
+                    <li><strong>Educational Purposes:</strong> Learning about malware analysis and threat intelligence</li>
+                    <li><strong>Compliance:</strong> Meeting organizational security requirements</li>
+                </ul>
+            </section>
+
+            <section id="prohibited-activities">
+                <h2>Prohibited Activities</h2>
+                <div class="warning">
+                    <p><strong>Strictly Prohibited:</strong> You must not use HashGuard Sentinel for any malicious, illegal, or unauthorized activities.</p>
+                </div>
+                
+                <p>You are prohibited from:</p>
+                <ul>
+                    <li>Using the Service for offensive cybersecurity activities</li>
+                    <li>Attempting to bypass or circumvent security measures</li>
+                    <li>Submitting hashes for malicious files you created or control</li>
+                    <li>Using the Service to violate applicable laws or regulations</li>
+                    <li>Reverse engineering, decompiling, or attempting to extract source code</li>
+                    <li>Automating access in excess of reasonable usage limits</li>
+                    <li>Interfering with or disrupting the Service or related systems</li>
+                    <li>Using the Service to harass, harm, or threaten others</li>
+                </ul>
+            </section>
+
+            <section id="intellectual-property">
+                <h2>Intellectual Property</h2>
+                
+                <h3>Our Rights</h3>
+                <p>HashGuard Sentinel and its content are owned by CyberEDT and are protected by intellectual property laws. This includes:</p>
+                <ul>
+                    <li>Software code and algorithms</li>
+                    <li>Database content and structure</li>
+                    <li>Documentation and user interfaces</li>
+                    <li>Trademarks and branding</li>
+                </ul>
+
+                <h3>Your Rights</h3>
+                <p>You retain ownership of:</p>
+                <ul>
+                    <li>Hash values you submit for analysis</li>
+                    <li>Your original files and data (never uploaded or stored by us)</li>
+                    <li>Analysis results for your internal use</li>
+                </ul>
+            </section>
+
+            <section id="api-usage-rules">
+                <h2>API Usage Rules</h2>
+                <p>If you use our API, you must comply with:</p>
+                <ul>
+                    <li>Rate limiting and usage quotas</li>
+                    <li>Authentication and authorization requirements</li>
+                    <li>Data format and protocol specifications</li>
+                    <li>Security best practices for API integration</li>
+                </ul>
+                <p>We reserve the right to suspend or terminate API access for violations.</p>
+            </section>
+
+            <section id="accuracy-disclaimer">
+                <h2>Accuracy Disclaimer</h2>
+                <div class="warning">
+                    <p><strong>Critical Notice:</strong> HashGuard Sentinel results are informational only and should not be used as the sole basis for security decisions.</p>
+                </div>
+                
+                <p>You acknowledge and agree that:</p>
+                <ul>
+                    <li>Analysis results may contain false positives or false negatives</li>
+                    <li>Threat intelligence data is provided "as is" without warranties</li>
+                    <li>Results should be corroborated with additional security tools</li>
+                    <li>CyberEDT is not responsible for decisions made based on our analysis</li>
+                </ul>
+            </section>
+
+            <section id="limitation-of-liability">
+                <h2>Limitation of Liability</h2>
+                <p>To the maximum extent permitted by law:</p>
+                <ul>
+                    <li>CyberEDT shall not be liable for any indirect, incidental, or consequential damages</li>
+                    <li>Our total liability shall not exceed the amount paid for our services (if any)</li>
+                    <li>We are not liable for business interruption, data loss, or security breaches</li>
+                    <li>We disclaim all warranties except those explicitly stated in these Terms</li>
+                </ul>
+            </section>
+
+            <section id="compliance-and-legal-obligations">
+                <h2>Compliance and Legal Obligations</h2>
+                <p>You must comply with all applicable laws and regulations when using HashGuard Sentinel, including:</p>
+                <ul>
+                    <li>Local, national, and international cybersecurity laws</li>
+                    <li>Data protection and privacy regulations</li>
+                    <li>Computer fraud and abuse statutes</li>
+                    <li>Industry-specific compliance requirements</li>
+                </ul>
+                <p>You are solely responsible for ensuring your use complies with applicable laws.</p>
+            </section>
+
+            <section id="service-availability">
+                <h2>Service Availability</h2>
+                <p>We strive to maintain high service availability but:</p>
+                <ul>
+                    <li>Service may be temporarily unavailable for maintenance or updates</li>
+                    <li>We do not guarantee uninterrupted or error-free operation</li>
+                    <li>Third-party services (like VirusTotal) may experience outages</li>
+                    <li>We may modify or discontinue features at our discretion</li>
+                </ul>
+            </section>
+
+            <section id="termination">
+                <h2>Termination</h2>
+                
+                <h3>Termination by You</h3>
+                <p>You may stop using HashGuard Sentinel at any time.</p>
+
+                <h3>Termination by Us</h3>
+                <p>We may suspend or terminate your access if you:</p>
+                <ul>
+                    <li>Violate these Terms of Use</li>
+                    <li>Engage in prohibited activities</li>
+                    <li>Compromise security or integrity of our systems</li>
+                    <li>Fail to comply with applicable laws</li>
+                </ul>
+
+                <h3>Effect of Termination</h3>
+                <p>Upon termination, your right to use the Service ceases immediately. Sections that by their nature should survive termination will continue to apply.</p>
+            </section>
+
+            <section id="governing-law">
+                <h2>Governing Law</h2>
+                <p>These Terms of Use are governed by and construed in accordance with the laws of India, without regard to conflict of law principles. Any disputes arising from these Terms shall be resolved in the courts of Vadodara, Gujarat, India.</p>
+            </section>
+
+            <section id="changes-to-terms">
+                <h2>Changes to Terms</h2>
+                <p>We may update these Terms from time to time. We will notify users of significant changes by:</p>
+                <ul>
+                    <li>Posting updated Terms on our website</li>
+                    <li>Sending email notifications to registered users</li>
+                    <li>Displaying prominent notices within the Service</li>
+                </ul>
+                <p>Continued use after changes constitutes acceptance of the updated Terms.</p>
+            </section>
+
+            <section id="severability">
+                <h2>Severability</h2>
+                <p>If any provision of these Terms is found to be unenforceable, the remaining provisions will continue in full force and effect.</p>
+            </section>
+
+            <section id="entire-agreement">
+                <h2>Entire Agreement</h2>
+                <p>These Terms constitute the entire agreement between you and CyberEDT regarding HashGuard Sentinel, superseding all prior agreements and communications.</p>
+            </section>
+
+            <section id="third-party-services">
+                <h2>Third-Party Services</h2>
+                <p>HashGuard Sentinel may integrate with third-party services. Your use of such services is subject to their respective terms of service and privacy policies.</p>
+            </section>
+
+            <section id="contact-information">
+                <h2>Contact Information</h2>
+                <div class="contact-info">
+                    <p><strong>Company:</strong> CyberEDT</p>
+                    <p><strong>Platform:</strong> CyberEDT Cybersecurity Tools</p>
+                    <p><strong>Tool:</strong> HashGuard Sentinel</p>
+                    <p><strong>Email:</strong> help@cyberedt.com</p>
+                    <p><strong>Website:</strong> https://cyberedt.com</p>
+                    <p><strong>Location:</strong> Vadodara, Gujarat, India</p>
+                </div>
+            </section>
+
+            <footer class="content-footer">
+                <div class="footer-buttons">
+                    <a href="/" class="back-to-dashboard">← Back to Dashboard</a>
+                    <button class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ Back to Top</button>
+                </div>
+                <p class="last-updated">Last updated: March 13, 2026</p>
+            </footer>
+        </main>
+    </div>
+
+    <script>
+        // Active navigation highlighting
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('section[id]');
+            
+            function updateActiveNav() {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (window.pageYOffset >= sectionTop - 100) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === '#' + current) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+            
+            window.addEventListener('scroll', updateActiveNav);
+            updateActiveNav();
+            
+            // Smooth scrolling for navigation links
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const targetSection = document.getElementById(targetId);
+                    if (targetSection) {
+                        targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
